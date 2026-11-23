@@ -51,7 +51,7 @@
 ## 📋 更新日志
 
 <details>
-<summary>[2025/02/01] v0.4.0 版本发布</summary>
+<summary>[2026/02/01] v0.4.0 版本发布</summary>
 
 ### 新功能
 - 多智能体协同：Supervisor + Workers (RAG/Web/Graph/Stats/MCP) 并行执行
